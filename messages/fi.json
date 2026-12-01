@@ -1,0 +1,759 @@
+{
+  "meta": {
+    "tagline": "Lemmikistäsi taideteos.",
+    "description": "Muuta koirasi tai kissasi kuva historialliseksi muotokuvaksi (keskiajan aatelisneito, viikinkisoturi, kuningas ja muita), painettuna museolaatuiselle A4- tai A3-paperille ja toimitettuna käsin Jyväskylässä.",
+    "create": "Luo muotokuva",
+    "artwork": "Muotokuvasi",
+    "order": "Tilaa vedos",
+    "thankYou": "Kiitos",
+    "terms": "Toimitusehdot",
+    "privacy": "Tietosuojaseloste",
+    "giftCard": "Lahjakortti",
+    "giftCardThanks": "Kiitos lahjakortin ostosta"
+  },
+  "nav": {
+    "create": "Luo",
+    "createPortrait": "Luo muotokuva",
+    "myCreations": "Omat luomukset",
+    "terms": "Toimitusehdot",
+    "privacy": "Tietosuoja",
+    "businessId": "Y-tunnus: {id}",
+    "madeIn": "Tehty Jyväskylässä",
+    "language": "Kieli",
+    "localeName": {
+      "en": "English",
+      "fi": "Suomi"
+    },
+    "themeLight": "Vaihda vaaleaan teemaan",
+    "themeDark": "Vaihda tummaan teemaan",
+    "mainNav": "Päävalikko",
+    "openMenu": "Avaa valikko",
+    "closeMenu": "Sulje valikko",
+    "sections": {
+      "styles": "Tyylit",
+      "how": "Näin se toimii",
+      "prints": "Vedokset",
+      "faq": "UKK"
+    },
+    "announcement": "<b>Maksuton esikatselu</b> noin minuutissa · kotiinkuljetus Jyväskylässä",
+    "explore": "Tutustu",
+    "help": "Apua",
+    "footerBlurb": "Historialliset muotokuvat koirastasi tai kissastasi taidepaperille painettuna, käsin toimitettuna Jyväskylässä. Katso ensin, päätä sitten.",
+    "securePayment": "Turvallinen maksu Stripen kautta",
+    "giftCard": "Lahjakortti",
+    "christmas": {
+      "beforeDeadline": "<b>Joululahja lemmikinomistajalle</b> 🎄 Tilaa viimeistään {date}, niin toimitamme ennen jouluaattoa.",
+      "afterDeadline": "<b>Ehdit vielä!</b> Osta lahjakortti – toimitetaan heti sähköpostilla.",
+      "afterDeadlineLink": "Osta lahjakortti"
+    }
+  },
+  "home": {
+    "heroTitle": "Lemmikkisi<br></br><em>taideteoksena</em>.",
+    "heroBody": "Lataa kuva, valitse hahmo ja näe koirasi tai kissasi historiallisena muotokuvana noin minuutissa. Maksat vain, jos rakastut siihen.",
+    "cta": "Luo muotokuvani",
+    "exampleAlt": "{pet} – {character}",
+    "howItWorks": "Näin se toimii",
+    "steps": {
+      "upload": {
+        "title": "Lataa kuva lemmikistäsi",
+        "body": "Mikä tahansa selkeä puhelinkuva, jossa kasvot näkyvät."
+      },
+      "character": {
+        "title": "Valitse hahmo",
+        "body": "Kolmetoista muotokuvaa keskiajan aatelisneidosta Diivaan."
+      },
+      "wall": {
+        "title": "Näe se kehystettynä",
+        "body": "Valmis noin minuutissa. Juuri sinun lemmikkisi."
+      },
+      "order": {
+        "title": "Tilaa vedos",
+        "body": "Painettu A4- tai A3-kokoon taidepaperille ja toimitettu käsin."
+      }
+    },
+    "printFeatures": {
+      "size": "A4 (21 × 29,7 cm) tai A3 (29,7 × 42 cm), sopii tavalliseen kehykseen",
+      "paper": "Paksu mattapintainen taidepaperi",
+      "checked": "Ihminen tarkistaa jokaisen ennen painamista",
+      "delivery": "Kotiinkuljetus ovellesi Jyväskylässä"
+    },
+    "faq": {
+      "likeness": {
+        "q": "Näyttääkö se todella lemmikiltäni?",
+        "a": "Juuri siitä on kyse. Säilytämme lemmikkisi kasvot, merkit ja värit ja vaihdamme vain asun ja taustan. Jokainen muotokuva tarkistetaan ennen kuin näet sen, ja ihminen tarkistaa sen vielä ennen painamista."
+      },
+      "photo": {
+        "q": "Millainen kuva toimii parhaiten?",
+        "a": "Terävä kuva hyvässä valossa, jossa lemmikkisi kasvot näkyvät selvästi ja se katsoo suunnilleen kameraan. Yksi lemmikki kuvaa kohden."
+      },
+      "pay": {
+        "q": "Pitääkö muotokuvan näkemisestä maksaa?",
+        "a": "Ei. Näet valmiin muotokuvan ensin ja maksat vain, jos haluat vedoksen."
+      },
+      "delivery": {
+        "q": "Minne toimitatte?",
+        "a": "Toimitamme käsin Jyväskylän alueella. Painamme ja toimitamme 7 arkipäivän kuluessa."
+      },
+      "privacy": {
+        "q": "Mitä kuvalleni tapahtuu?",
+        "a": "Kuvasi pysyy yksityisenä. Sitä käytetään vain muotokuvasi luomiseen, ja sijaintitiedot poistetaan heti latauksen yhteydessä."
+      },
+      "giftCards": {
+        "q": "Miten lahjakortti toimii?",
+        "a": "Valitset lahjakortin A4- tai A3-vedokselle ja maksat sen turvallisesti. Lähetämme kortin saajalle sähköpostilla valitsemanasi päivänä, tai saat sen itse tulostettavana PDF:nä annettavaksi käsin. Saaja lataa kuvan lemmikistään, valitsee tyylin, katsoo esikatselun maksutta ja kirjoittaa koodin tilatessaan. Jos hän valitsee A4-kortilla A3-koon, hän maksaa vain erotuksen."
+      },
+      "giftCardValidity": {
+        "q": "Kuinka kauan lahjakortti on voimassa?",
+        "a": "{months} kuukautta ostopäivästä. Viimeinen käyttöpäivä lukee kortissa ja sähköpostissa. Koodin voi käyttää kerran."
+      },
+      "christmasDelivery": {
+        "q": "Ehdinkö saada tilauksen ennen joulua?",
+        "a": "Kyllä, kun tilaat viimeistään {date}. Painamme ja toimitamme vedokset käsin {city}n alueella, ja kaikki viimeistään {date} tehdyt tilaukset ehtivät perille ennen jouluaattoa."
+      },
+      "missedDeadline": {
+        "q": "Entä jos en ehdi tilata ajoissa?",
+        "a": "Voit tilata edelleen, ja toimitamme tavalliseen tapaan 7 arkipäivän kuluessa – vedos ei kuitenkaan välttämättä ehdi jouluksi. Lahjakortti ehtii aina: se toimitetaan heti sähköpostilla, ja saaja luo muotokuvan silloin kun haluaa."
+      }
+    },
+    "ctaTitle": "Valmis näkemään lemmikkisi <em>seinälläsi</em>?",
+    "ctaBody": "Se vie minuutin, ja esikatselu on maksuton.",
+    "slideshowLabel": "Esimerkkimuotokuvia",
+    "showSlide": "Näytä {title}",
+    "heroChip": "Maksuton esikatselu · ei maksukorttia",
+    "seeAllStyles": "Katso kaikki {count} tyyliä",
+    "heroFacts": {
+      "noAccount": "Ei rekisteröitymistä"
+    },
+    "badges": {
+      "preview": "Valmis noin minuutissa",
+      "seal": "KATSO ENSIN · SITTEN PAINAMME · "
+    },
+    "trustLabel": "Miksi Nordic Shop",
+    "trust": {
+      "freePreview": "Maksuton esikatselu ilman rekisteröitymistä",
+      "minute": "Muotokuva noin minuutissa",
+      "styles": "{count} muotokuvatyyliä",
+      "paper": "A4- ja A3-taidevedokset",
+      "checked": "Ihminen tarkistaa ennen painamista",
+      "delivery": "Käsin toimitettuna Jyväskylässä",
+      "payment": "Turvallinen maksu Stripen kautta"
+    },
+    "story": {
+      "caption": "Olohuoneessasi",
+      "title": "He ovat osa perhettä. Nyt he ovat osa <em>galleriaa</em>.",
+      "body": "Vanhat mestarit maalasivat kuninkaita, kuningattaria ja kenraaleja. Me maalaamme sen, joka odottaa sinua ovella: kasvot, merkit ja ilmeen, puettuna museon seinälle sopivaan muotokuvaan.",
+      "chip": "Kasvot ja merkit pysyvät omina"
+    },
+    "styles": {
+      "title": "Valitse <u>hahmo</u>, joka sopii juuri hänelle.",
+      "body": "{count} muotokuvaa vanhojen mestareiden öljyväreistä moderniin studiotyyliin.",
+      "filterLabel": "Suodata tyylejä",
+      "filters": {
+        "all": "Kaikki",
+        "feminine": "Naiset",
+        "masculine": "Herrat"
+      },
+      "choose": "Valitse"
+    },
+    "promise": {
+      "big": "0 €",
+      "title": "muotokuvan näkemiseen. <em>Maksat vain</em>, jos haluat sen seinällesi.",
+      "points": {
+        "free": "Maksuton esikatselu",
+        "minute": "Valmis noin minuutissa",
+        "pay": "Maksat vain vedoksesta"
+      }
+    },
+    "how": {
+      "title": "Puhelimen kuvasta muotokuvaksi <em>seinällesi</em>.",
+      "body": "Ei rekisteröitymistä eikä taiteilijan odottelua. Näet valmiin muotokuvan ennen kuin päätät mitään.",
+      "photoTag": "Sinun kuvasi",
+      "portraitTag": "Muotokuva"
+    },
+    "examples": {
+      "title": "Oikea lemmikki ja <em>hänen muotokuvansa</em>.",
+      "body": "Asiakkaidemme oikeita kuvia tekemämme muotokuvan rinnalla."
+    },
+    "prints": {
+      "title": "Painettu <em>seinällesi</em>.",
+      "sizes": {
+        "small": "Sopii hyllylle, työpöydälle tai taulukokoelmaan.",
+        "large": "Näyttävä taulu sohvan yläpuolelle."
+      }
+    },
+    "faqTitle": "Kysymyksiä ja <em>vastauksia</em>.",
+    "faqBody": "Jäikö jotain kysyttävää? Lähetä meille viesti, niin vastaamme.",
+    "faqContact": "Lähetä sähköpostia",
+    "gift": {
+      "eyebrow": "Joululahja",
+      "title": "Lahja, jota ei löydy <em>kaupasta</em>",
+      "body": "Lemmikki on perheenjäsen. Muotokuva, jossa se on kuningas, aatelisneito tai viikinkisoturi, on lahja joka saa nauramaan ja liikuttumaan – ja jää seinälle vuosiksi.",
+      "noPhoto": "Eikö sinulla ole kuvaa saajan lemmikistä? Anna lahjakortti, niin saaja luo muotokuvan itse.",
+      "deadline": "Tilaa viimeistään {date}, niin vedos ehtii perille ennen jouluaattoa.",
+      "ctaCreate": "Luo muotokuva",
+      "ctaGiftCard": "Osta lahjakortti"
+    }
+  },
+  "characters": {
+    "trendsetter": {
+      "name": "Trendinäyttäjä",
+      "tagline": "Katutyyliä täysillä",
+      "as": "trendinäyttäjänä"
+    },
+    "ermine-king": {
+      "name": "Hermeliinikuningas",
+      "tagline": "Kruunu, hermeliini ja punainen sametti",
+      "as": "hermeliinikuninkaana"
+    },
+    "lady-in-green": {
+      "name": "Nainen vihreässä",
+      "tagline": "Renessanssin helmet ja pitsit",
+      "as": "vihreäpukuisena naisena"
+    },
+    "professor": {
+      "name": "Professori",
+      "tagline": "Tweediä, kaulahuivi ja lukulasit",
+      "as": "professorina"
+    },
+    "diva": {
+      "name": "Diiva",
+      "tagline": "Pinkkiä nahkaa ja kissansilmälasit",
+      "as": "diivana"
+    },
+    "medieval-lady": {
+      "name": "Keskiajan aatelisneito",
+      "tagline": "Linnan sulokas aatelisnainen",
+      "as": "keskiajan aatelisneitona"
+    },
+    "renaissance-lady": {
+      "name": "Renessanssin hovinainen",
+      "tagline": "Italialaisten mestareiden maalaama ylimys",
+      "as": "renessanssin hovinaisena"
+    },
+    "royal-queen": {
+      "name": "Kuningatar",
+      "tagline": "Majesteettinen kuningatar palatsissaan",
+      "as": "kuningattarena"
+    },
+    "medieval-lord": {
+      "name": "Keskiajan linnanherra",
+      "tagline": "Suuren salin jalo herra",
+      "as": "keskiajan linnanherrana"
+    },
+    "viking-warrior": {
+      "name": "Viikinkisoturi",
+      "tagline": "Peloton pohjoisen soturi vuonojen maalta",
+      "as": "viikinkisoturina"
+    },
+    "renaissance-nobleman": {
+      "name": "Renessanssin aatelismies",
+      "tagline": "Vanhojen mestareiden varakas aatelinen",
+      "as": "renessanssin aatelismiehenä"
+    },
+    "royal-king": {
+      "name": "Kuningas",
+      "tagline": "Kruunattu hallitsija sametissa ja kullassa",
+      "as": "kuninkaana"
+    },
+    "explorer": {
+      "name": "Jalo löytöretkeilijä",
+      "tagline": "Suuren aikakauden herrasmiesseikkailija",
+      "as": "jalona löytöretkeilijänä"
+    },
+    "general": {
+      "name": "Kenraali",
+      "tagline": "Keisarillisen armeijan kunnostautunut komentaja",
+      "as": "kenraalina"
+    },
+    "exampleAlt": "Esimerkkimuotokuva: {name}",
+    "petPhoto": "Lemmikin kuva"
+  },
+  "catalog": {
+    "products": {
+      "a3-premium-print": {
+        "name": "Premium-lemmikkimuotokuva",
+        "description": "Museolaatuinen vedos paksulle mattapintaiselle taidepaperille tyylikkäällä kermanvärisellä reunuksella, koossa A4 tai A3. Sopii tavalliseen kehykseen."
+      }
+    },
+    "variants": {
+      "PRINT-A4": "A4 (21 × 29,7 cm)",
+      "PRINT-A3": "A3 (29,7 × 42 cm)"
+    },
+    "delivery": {
+      "local_delivery": {
+        "name": "Kotiinkuljetus",
+        "description": "Toimitamme käsin ovellesi Jyväskylän alueella 7 arkipäivän kuluessa."
+      },
+      "pickup": {
+        "name": "Nouto",
+        "description": "Nouda tilauksesi meiltä Jyväskylästä. Ilmoitamme, kun se on valmis."
+      }
+    },
+    "lineItem": "{product} – {character}"
+  },
+  "create": {
+    "steps": {
+      "upload": "Lataa kuva",
+      "character": "Valitse hahmo",
+      "portrait": "Muotokuvasi"
+    },
+    "progressLabel": "Eteneminen",
+    "limitTitle": "Olet luonut {limit} muotokuvaa.",
+    "limitBody": "Valitse suosikkisi ja tee siitä taulu seinällesi.",
+    "viewCreations": "Näytä omat luomukset",
+    "uploadTitle": "Lataa kuva lemmikistäsi",
+    "uploadBody": "Selkeä, hyvin valaistu kuva, jossa kasvot näkyvät, toimii parhaiten. Yksi lemmikki kuvaa kohden.",
+    "petName": "Lemmikin nimi (valinnainen)",
+    "petNamePlaceholder": "esim. Max",
+    "yourPhoto": "Kuvasi",
+    "uploading": "Ladataan kuvaa…",
+    "validating": "Tarkistetaan kuvaa…",
+    "choosePhoto": "Valitse kuva",
+    "busyHint": "Tämä vie vain muutaman sekunnin",
+    "formats": "Kameran rullalta · JPG, PNG, HEIC",
+    "tips": {
+      "face": "✓ Kasvot näkyvät",
+      "light": "✓ Hyvä valo",
+      "single": "✓ Yksi lemmikki"
+    },
+    "consent": "Lataamalla kuvan hyväksyt <terms>toimitusehdot</terms> ja <privacy>tietosuojaselosteen</privacy>. Kuvasi pysyy yksityisenä.",
+    "chooseTitle": "Valitse hahmo",
+    "chooseTitleFor": "Valitse hahmo lemmikille {name}",
+    "differentPhoto": "Käytä toista kuvaa",
+    "characterLegend": "Hahmo",
+    "yourPet": "Lemmikkisi",
+    "createButton": "Luo muotokuva: {name}",
+    "chooseFirst": "Valitse hahmo",
+    "footnote": "Maksuton esikatselu · vie noin minuutin · {remaining}/{limit} ilmaista muotokuvaa jäljellä",
+    "charactersTeaser": "{count} hahmoa odottaa lemmikkiäsi",
+    "scan": {
+      "title": "Studio tutkii kuvaasi",
+      "upload": "Ladataan kuvaa",
+      "detect": "Etsitään lemmikkiä",
+      "face": "Tunnistetaan kasvot",
+      "sharp": "Tarkistetaan terävyys",
+      "light": "Arvioidaan valaistus",
+      "ready": "Valmistellaan maalaustelinettä"
+    }
+  },
+  "photoRejection": {
+    "no_pet": "Emme löytäneet kuvasta lemmikkiä. Lataa kuva, jossa lemmikkisi näkyy selvästi.",
+    "multiple_pets": "Kuvassa näkyy useampi eläin. Lataa toistaiseksi kuva, jossa on vain yksi lemmikki.",
+    "too_small": "Lemmikkisi näyttää kuvassa melko pieneltä. Kokeile lähempää otettua kuvaa, jossa kasvot täyttävät enemmän kuvasta.",
+    "blurry": "Kuva näyttää hieman sumealta tai tummalta. Lataa terävämpi kuva hyvässä valossa.",
+    "face_not_visible": "Meidän täytyy nähdä lemmikkisi kasvot. Lataa kuva, jossa se katsoo kameraa kohti.",
+    "inappropriate": "Emme voi käyttää tätä kuvaa. Lataa kuva lemmikistäsi.",
+    "unreadable": "Emme saaneet kuvaa luettua. Kokeile toista kuvaa.",
+    "default": "Lataa selkeämpi kuva, jossa lemmikkisi näkyy selvästi.",
+    "TOO_SMALL": "Kuva on liian pieni ({width} × {height} pikseliä). Lataa kuva, jonka lyhyempi sivu on vähintään {minPx} pikseliä – alkuperäinen kuva kameran rullalta toimii parhaiten, ei pikaviestimestä tallennettu."
+  },
+  "errors": {
+    "GENERIC": "Jokin meni pieleen. Yritä uudelleen.",
+    "NETWORK": "Jokin meni pieleen. Tarkista verkkoyhteytesi ja yritä uudelleen.",
+    "UPLOAD_FAILED": "Kuvan lataus epäonnistui. Tarkista verkkoyhteytesi ja yritä uudelleen.",
+    "VALIDATION": "Tarkista lomakkeen tiedot ja yritä uudelleen.",
+    "INTERNAL": "Jokin meni pieleen. Yritä uudelleen.",
+    "BAD_JSON": "Jokin meni pieleen. Yritä uudelleen.",
+    "BAD_ORIGIN": "Jokin meni pieleen. Lataa sivu uudelleen ja yritä uudestaan.",
+    "CAPTCHA": "Vahvista, ettet ole robotti, ja yritä uudelleen.",
+    "RATE_LIMITED": "Nyt mennään vähän liian nopeasti. Odota hetki ja yritä uudelleen.",
+    "PAYLOAD_TOO_LARGE": "Lataa pienempi kuva.",
+    "FILE_TOO_LARGE": "Lataa pienempi kuva.",
+    "UNSUPPORTED_FORMAT": "Lataa JPG-, PNG-, WebP- tai HEIC-kuva.",
+    "UNREADABLE_IMAGE": "Emme saaneet kuvaa luettua. Kokeile toista kuvaa.",
+    "UPLOAD_MISSING": "Kuvan lataus jäi kesken. Yritä uudelleen.",
+    "PHOTO_NOT_VALID": "Lataa selkeämpi kuva, jossa lemmikkisi näkyy selvästi.",
+    "NO_SESSION": "Istuntosi on vanhentunut. Lataa kuva uudelleen.",
+    "FORBIDDEN": "Linkki on vanhentunut. Yritä uudelleen.",
+    "NOT_FOUND": "Emme löytäneet hakemaasi. Aloita alusta.",
+    "NOT_AVAILABLE": "Tämä ei ole juuri nyt saatavilla. Yritä myöhemmin uudelleen.",
+    "NOT_READY": "Muotokuvasi ei ole vielä valmis. Yritä hetken kuluttua uudelleen.",
+    "GENERATION_LIMIT": "Olet käyttänyt kaikki ilmaiset muotokuvasi. Valitse suosikkisi ja tilaa se.",
+    "BAD_DELIVERY": "Valitse toimitustapa.",
+    "ADDRESS_REQUIRED": "Anna toimitusosoite.",
+    "OUT_OF_AREA": "Valitettavasti toimitamme toistaiseksi vain Jyväskylän alueelle. Tarkista postinumero.",
+    "PROMO_INVALID": "Tämä alennuskoodi ei ole voimassa.",
+    "BAD_VARIANT": "Valitse vedoksen koko.",
+    "GIFT_CARD_INVALID": "Tämä lahjakorttikoodi ei ole voimassa.",
+    "GIFT_CARD_USED": "Tämä lahjakortti on jo käytetty.",
+    "GIFT_CARD_EXPIRED": "Tämän lahjakortin voimassaolo on päättynyt.",
+    "GIFT_CARD_IN_USE": "Tämä lahjakortti on juuri käytössä toisessa tilauksessa. Yritä hetken kuluttua uudelleen.",
+    "GIFT_CARD_BAD_DATE": "Valitse lähetyspäivä tästä päivästä eteenpäin.",
+    "PROMO_WITH_GIFT_CARD": "Samassa tilauksessa voi käyttää joko alennuskoodia tai lahjakorttia."
+  },
+  "artwork": {
+    "stages": {
+      "queued": "Kuva vastaanotettu",
+      "generating": "Muotokuvaa maalataan",
+      "evaluating": "Jokainen yksityiskohta tarkistetaan",
+      "finalizing": "Vedosta valmistellaan"
+    },
+    "creatingTitle": "Luomme lemmikkisi muotokuvaa…",
+    "reassureShort": "Tämä vie yleensä noin minuutin.",
+    "reassureMedium": "Melkein valmista – viimeistelemme yksityiskohtia huolella.",
+    "reassureLong": "Työ on vielä kesken. Tarkistamme jokaisen muotokuvan kahdesti, joten tämä vie hieman kauemmin.",
+    "keepOpen": "Voit pitää sivun auki.",
+    "pollError": "Yhteydessä on ongelmia – yritämme edelleen.",
+    "emailSaved": "Lähetämme sinulle linkin muotokuvaasi sähköpostitse.",
+    "emailSend": "Lähetä",
+    "emailPlaceholder": "sinä@esimerkki.fi",
+    "emailInvalid": "Anna kelvollinen sähköpostiosoite",
+    "emailWhileWaiting": "Etkö halua odottaa? Saat linkin sähköpostiisi (valinnainen)",
+    "emailWhereToSend": "Mihin lähetämme sen?",
+    "emailSendThis": "Lähetä tämä muotokuva sähköpostiini",
+    "reviewTitle": "Muotokuvasi saa viimeisen silauksen",
+    "reviewBody": "Automaattinen tarkistuksemme ei ollut tähän täysin tyytyväinen, joten ihminen tarkistaa sen ennen kuin näet sen. Tämä vie yleensä muutaman tunnin.",
+    "failedTitle": "Emme saaneet luotua tätä muotokuvaa",
+    "failedBody": "Meidän päässämme meni jokin pieleen. Usein auttaa, kun yrität uudelleen tai käytät toista kuvaa. Tämä ei kuluttanut ilmaista muotokuvaa.",
+    "tryAgain": "Yritä uudelleen",
+    "differentPhoto": "Käytä toista kuvaa",
+    "eyebrow": "Muotokuvasi",
+    "yourPet": "Lemmikkisi",
+    "title": "{pet} {characterAs}",
+    "alt": "{pet} – {character}",
+    "motto": "Sinun lemmikkisi. Sinun tarinasi. Sinun taideteoksesi.",
+    "limitTitle": "Olet luonut {limit} muotokuvaa. Mikä niistä kuuluu seinällesi?",
+    "limitBody": "Napauta mitä tahansa luomustasi alla nähdäksesi sen kehystettynä ja tilaa sitten suosikkisi.",
+    "orderArtwork": "Tilaa tämä taideteos · alk. {price}",
+    "orderPrint": "Tilaa tämä vedos · alk. {price}",
+    "tryAnother": "Kokeile toista hahmoa",
+    "viewCreations": "Näytä omat luomukset",
+    "checkedByPerson": "✓ Ihminen tarkistaa ennen painamista",
+    "localDelivery": "✓ Kotiinkuljetus Jyväskylässä",
+    "paintingTips": {
+      "sketch": "Luonnostellaan asentoa…",
+      "palette": "Sekoitetaan öljyvärejä…",
+      "fur": "Maalataan jokainen viiksikarva…",
+      "costume": "Ommellaan asua…",
+      "gold": "Lisätään kultakirjailuja…",
+      "light": "Asetellaan kynttilänvaloa…",
+      "varnish": "Lakataan kangasta…"
+    }
+  },
+  "gallery": {
+    "title": "Omat luomukset",
+    "usage": "{used}/{limit} ilmaista muotokuvaa käytetty",
+    "item": "Muotokuva: {name}",
+    "itemActive": "Muotokuva: {name} (näkyvissä)",
+    "painting": "Maalataan…",
+    "finalTouches": "Viimeistellään"
+  },
+  "frame": {
+    "caption": "Esikatselu · kehys ei sisälly",
+    "colourLabel": "Kehyksen väri",
+    "colourOption": "Kehys: {colour}",
+    "colours": {
+      "oak": "Tammi",
+      "black": "Musta",
+      "white": "Valkoinen"
+    },
+    "viewLabel": "Näkymä",
+    "viewRoom": "Kotonasi",
+    "viewClose": "Lähikuva",
+    "roomAlt": "Viihtyisä olohuone ja sohva ikkunan vieressä",
+    "enlarge": "Näytä suurempana",
+    "close": "Sulje"
+  },
+  "order": {
+    "unavailableTitle": "Tätä muotokuvaa ei voi tilata",
+    "unavailableBody": "Se voi olla vielä työn alla, tai linkki on puutteellinen.",
+    "createPortrait": "Luo muotokuva",
+    "title": "Tilaa vedos",
+    "cancelled": "Maksu peruttiin. Voit yrittää uudelleen, kun olet valmis.",
+    "yourPortrait": "Muotokuvasi",
+    "petAs": "{pet} – {character}",
+    "print": "Vedos",
+    "delivery": "Toimitus",
+    "free": "Maksuton",
+    "total": "Yhteensä",
+    "vatNote": "Hintoihin sisältyy arvonlisävero. Turvallinen maksu Stripen kautta.",
+    "yourDetails": "Tietosi",
+    "fullName": "Koko nimi",
+    "email": "Sähköposti",
+    "phone": "Puhelin",
+    "phonePlaceholder": "+358 40 123 4567",
+    "phoneHint": "Käytetään vain toimituksen sopimiseen.",
+    "deliveryAddress": "Toimitusosoite",
+    "street": "Katuosoite",
+    "line2": "Huoneisto, porras (valinnainen)",
+    "postalCode": "Postinumero",
+    "city": "Kaupunki",
+    "notes": "Toimitusohjeet (valinnainen)",
+    "notesPlaceholder": "Ovikoodi, nimi ovessa, sopivin toimitusaika…",
+    "country": "Maa",
+    "countryFinland": "Suomi",
+    "deliveryAreaNote": "Toimitamme osoitteisiin Jyväskylän alueella (postinumerot alkavat 40).",
+    "promoLabel": "Alennuskoodi",
+    "promoApply": "Käytä",
+    "promoApplied": "Alennuskoodi {code} käytössä",
+    "promoRemove": "Poista",
+    "promoDiscount": "{code} (−{percent} %)",
+    "promoLine": "alennuskoodi {code} −{percent} %",
+    "submit": "Jatka maksamaan · {total}",
+    "submitFree": "Tee maksuton tilaus",
+    "returnsNote": "Koska jokainen muotokuva on yksilöllinen, sitä ei voi palauttaa – mutta jos vedoksessa on ongelma, korjaamme asian.",
+    "fieldErrors": {
+      "name": "Anna nimesi",
+      "email": "Anna kelvollinen sähköpostiosoite",
+      "phone": "Anna kelvollinen puhelinnumero",
+      "address": "Anna katuosoite ja kaupunki"
+    },
+    "size": "Vedoksen koko",
+    "giftCardLabel": "Lahjakortti",
+    "giftCardApply": "Lunasta",
+    "giftCardApplied": "Lahjakortti {code} käytössä",
+    "giftCardRemove": "Poista",
+    "giftCardCredit": "Lahjakortti ({size})",
+    "giftCardLine": "lahjakortti −{amount}",
+    "giftCardHint": "Lahjakorttisi kattaa {size}-vedoksen. Isommasta koosta maksat vain erotuksen.",
+    "giftCardOrPromo": "Voit käyttää joko alennuskoodia tai lahjakorttia.",
+    "isGift": "Onko tämä lahja?",
+    "isGiftHint": "Lisää lahjapaketointi ja tervehdys.",
+    "giftWrap": "Lahjapaketointi",
+    "giftWrapPrice": "+{price}",
+    "giftMessage": "Tervehdys korttiin (valinnainen)",
+    "giftMessagePlaceholder": "Hyvää joulua! Nyt Nappikin pääsee seinälle.",
+    "giftMessageHint": "Kirjoitamme tervehdyksen korttiin, joka tulee pakettiin.",
+    "hidePrices": "Piilota hinnat lähetteestä"
+  },
+  "orderStatus": {
+    "missingRef": "Tilausviite puuttuu.",
+    "missing": "Emme löytäneet tätä tilausta nykyisestä istunnostasi. Tilausvahvistuksessa ovat kaikki tiedot.",
+    "failedTitle": "Maksu ei mennyt läpi",
+    "failedBody": "Rahaa ei veloitettu. Voit yrittää uudelleen muotokuvasi sivulta.",
+    "processing": "Maksua käsitellään…",
+    "slow": "Tämä kestää tavallista kauemmin. Saat sähköpostin heti, kun maksusi on vahvistettu.",
+    "moment": "Tämä vie vain hetken.",
+    "thanks": "Kiitos!",
+    "orderNumber": "Tilaus #{number}",
+    "confirmation": "Yksilöllistä lemmikkitaidettasi valmistellaan nyt. Lähetimme vahvistuksen osoitteeseen <strong>{email}</strong>.",
+    "status": "Tila",
+    "totalPaid": "Maksettu yhteensä",
+    "delivery": "Toimitus",
+    "pickup": "Nouto",
+    "localDelivery": "Kotiinkuljetus",
+    "createAnother": "Luo uusi muotokuva",
+    "yourPortrait": "Muotokuvasi",
+    "redirecting": "Palaat pian etusivulle…",
+    "statuses": {
+      "paid": "Maksu vastaanotettu",
+      "approved": "Hyväksytty painettavaksi",
+      "printing": "Painossa",
+      "ready": "Valmis",
+      "delivered": "Toimitettu",
+      "on_hold": "Tarkistamme yhtä yksityiskohtaa ja otamme sinuun yhteyttä"
+    }
+  },
+  "notFound": {
+    "title": "Emme löytäneet sivua",
+    "body": "Linkki voi olla puutteellinen tai vanhentunut.",
+    "home": "Siirry etusivulle"
+  },
+  "error": {
+    "title": "Jokin meni pieleen",
+    "body": "Yritä uudelleen. Jos ongelma toistuu, ota meihin yhteyttä, niin autamme.",
+    "retry": "Yritä uudelleen"
+  },
+  "legal": {
+    "draft": "Luonnos – paikkamerkkiteksti, joka on tarkistettava ja täydennettävä (käsittelijät) ennen julkaisua.",
+    "terms": {
+      "title": "Toimitusehdot",
+      "intro": "Nämä ehdot koskevat {name} -palvelun tilauksia. Palvelun tarjoaa {legalName} (Y-tunnus {businessId}).",
+      "sections": {
+        "portrait": {
+          "title": "Muotokuvasi",
+          "body": "Näet esikatselun muotokuvastasi ennen ostoa. Painettu teos valmistetaan tämän esikatselun pohjalta. Pienet värierot näytön ja paperin välillä ovat normaaleja."
+        },
+        "prices": {
+          "title": "Hinnat ja maksaminen",
+          "body": "Hinnat ovat euroina, ja niihin sisältyy arvonlisävero. Maksu veloitetaan kassalla Stripen kautta."
+        },
+        "delivery": {
+          "title": "Toimitus",
+          "body": "Toimitamme käsin Jyväskylän alueella. Toimitamme 7 arkipäivän kuluessa maksusta."
+        },
+        "returns": {
+          "title": "Yksilölliset tuotteet ja palautukset",
+          "body": "Koska jokainen muotokuva tehdään tilauksesta omasta kuvastasi, 14 päivän peruuttamisoikeus ei koske yksilöllisiä tuotteita (kuluttajansuojalaki 6 luku 16 §). Jos vedos saapuu vahingoittuneena tai siinä on painovirhe, ota meihin yhteyttä 14 päivän kuluessa, niin painamme sen uudelleen tai palautamme rahasi."
+        },
+        "photo": {
+          "title": "Kuvasi",
+          "body": "Vahvistat, että sinulla on oikeus käyttää lataamaasi kuvaa. Kuva pysyy sinun omaisuutenasi; voit käyttää muotokuvaasi henkilökohtaisiin tarkoituksiin."
+        }
+      }
+    },
+    "privacy": {
+      "title": "Tietosuojaseloste",
+      "intro": "Tässä selosteessa kerrotaan, miten {name} (\"me\") käsittelee henkilötietoja. Palvelun tarjoaa {legalName} (Y-tunnus {businessId}).",
+      "sections": {
+        "collect": {
+          "title": "Mitä tietoja keräämme",
+          "body": "Lataamasi kuvan, lemmikkisi nimen, jos annat sen, sekä tilatessasi nimesi, sähköpostiosoitteesi, puhelinnumerosi ja toimitusosoitteesi. Maksut käsittelee Stripe; emme koskaan näe korttitietojasi."
+        },
+        "photos": {
+          "title": "Miten kuvia käsitellään",
+          "body": "Kun lataat kuvan, poistamme sen metatiedot (myös mahdolliset sijaintitiedot) ja tallennamme yksityisen kopion. Muotokuvan luomiseksi kuva lähetetään kuvanluontipalveluumme [nimi, esim. fal.ai] ja laaduntarkistuspalveluumme [nimi, esim. Anthropic]. Nämä palveluntarjoajat käsittelevät kuvaa puolestamme ja voivat sijaita EU:n ulkopuolella; nojaamme [vakiosopimuslausekkeisiin / palveluntarjoajan käsittelysopimukseen]. Emme käytä kuvia mallien kouluttamiseen."
+        },
+        "why": {
+          "title": "Miksi käytämme tietojasi",
+          "body": "Muotokuvasi luomiseen ja tilauksesi toimittamiseen (sopimus), kirjanpitolain edellyttämien tietojen säilyttämiseen (lakisääteinen velvoite) sekä palvelumme käytön ymmärtämiseen koostetasolla (oikeutettu etu)."
+        },
+        "retention": {
+          "title": "Kuinka kauan säilytämme tietoja",
+          "body": "Tilaustiedot säilytetään niin kauan kuin kirjanpitolaki edellyttää."
+        },
+        "rights": {
+          "title": "Oikeutesi",
+          "body": "Voit milloin tahansa pyytää saada nähdä, korjata tai poistaa tietosi kirjoittamalla osoitteeseen {email}. Voit myös tehdä valituksen tietosuojavaltuutetulle."
+        }
+      }
+    }
+  },
+  "email": {
+    "footer": {
+      "questions": "Kysyttävää? Vastaa tähän viestiin tai kirjoita osoitteeseen {email}.",
+      "signoff": "{name} · Käsin painettu Jyväskylässä"
+    },
+    "confirmation": {
+      "subject": "Maksu vastaanotettu – tilaus #{number}",
+      "preheader": "Kiitos, {name}! Muotokuvasi on nyt studiossamme.",
+      "eyebrow": "Maksu vahvistettu",
+      "title": "Kiitos, {name}!",
+      "intro": "Maksusi on vastaanotettu, ja muotokuvasi on nyt studiossamme valmiina painettavaksi museolaatuiselle paperille. Tässä kuittisi.",
+      "heroAlt": "Kuva lemmikistä {pet}",
+      "details": {
+        "order": "Tilausnumero",
+        "pet": "Lemmikki",
+        "portrait": "Muotokuva",
+        "delivery": "Toimitus",
+        "paid": "Maksettu summa",
+        "date": "Maksupäivä",
+        "size": "Koko",
+        "giftCard": "Lahjakortti",
+        "gift": "Lahja",
+        "giftWrapped": "Lahjapaketoitu",
+        "giftNotWrapped": "Ei paketointia"
+      },
+      "portrait": "{pet} {characterAs}",
+      "nextTitle": "Mitä seuraavaksi tapahtuu",
+      "next": {
+        "check": "Studiomme tarkistaa muotokuvasi silmämääräisesti ennen painamista.",
+        "print": "Painamme sen paksulle mattapintaiselle taidepaperille kermanvärisellä reunuksella.",
+        "delivery": "Ilmoitamme sähköpostilla, kun se on matkalla luoksesi.",
+        "pickup": "Ilmoitamme sähköpostilla heti, kun se on noudettavissa."
+      },
+      "journey": "Muotokuvasi on pian matkalla luoksesi",
+      "journeyFrom": "Studio",
+      "journeyTo": "Kotisi"
+    },
+    "ready": {
+      "subject": "Lemmikkimuotokuvasi on valmis (tilaus #{number})",
+      "eyebrow": "Tilaus #{number}",
+      "title": "Lemmikkimuotokuvasi on valmis",
+      "greeting": "Hei {name}, hyviä uutisia!",
+      "pickup": "Se on noudettavissa. Lähetämme sinulle tarkemmat tiedot.",
+      "delivery": "Se on painettu ja pakattu, ja toimitamme sen sinulle pian.",
+      "order": "Tilaus",
+      "status": "Tila",
+      "statusPickup": "Noudettavissa",
+      "statusDelivery": "Pian toimituksessa"
+    }
+  },
+  "giftCard": {
+    "lineItem": "Lahjakortti – {size}-taidevedos",
+    "lineItemDescription": "Saaja: {recipient} · {product}",
+    "page": {
+      "eyebrow": "Lahjakortti",
+      "title": "Anna lahjaksi <em>muotokuva</em> lemmikistä",
+      "body": "Saaja lataa kuvan lemmikistään, valitsee yhden {count} tyylistä ja saa taidevedoksen kotiin. Sinun ei tarvitse olla kuvaa.",
+      "points": {
+        "photo": "Ei tarvita kuvaa saajan lemmikistä",
+        "preview": "Saaja näkee muotokuvan maksutta ennen tilausta",
+        "valid": "Voimassa {months} kuukautta"
+      },
+      "sizeLegend": "Mitä lahjakortti kattaa?",
+      "sizeOption": "{size}-vedos",
+      "buyerLegend": "Sinun tietosi",
+      "buyerName": "Nimesi",
+      "buyerEmail": "Sähköpostisi",
+      "buyerEmailHint": "Kuitti ja tulostettava kortti lähetetään tähän osoitteeseen.",
+      "recipientLegend": "Saaja",
+      "recipientName": "Saajan nimi",
+      "message": "Henkilökohtainen viesti (valinnainen)",
+      "messagePlaceholder": "Hyvää joulua! Nyt Nappikin pääsee seinälle.",
+      "messageHint": "Enintään {max} merkkiä. Viesti näkyy kortissa.",
+      "deliveryLegend": "Miten lahjakortti toimitetaan?",
+      "deliveryRecipient": "Sähköpostilla suoraan saajalle",
+      "deliveryRecipientHint": "Valitse päivä, jolloin lähetämme sen.",
+      "deliveryBuyer": "Minulle tulostettavana PDF:nä",
+      "deliveryBuyerHint": "Annat kortin itse – lähetämme sen sinulle heti.",
+      "recipientEmail": "Saajan sähköposti",
+      "sendOn": "Lähetyspäivä",
+      "submit": "Siirry maksamaan · {price}",
+      "secure": "Turvallinen maksu Stripen kautta. Kortti on voimassa {months} kuukautta.",
+      "cancelled": "Maksu peruttiin, eikä veloitusta tehty. Voit yrittää uudelleen.",
+      "fieldErrors": {
+        "buyerName": "Kirjoita nimesi.",
+        "buyerEmail": "Kirjoita toimiva sähköpostiosoite.",
+        "recipientName": "Kirjoita saajan nimi.",
+        "recipientEmail": "Kirjoita saajan sähköpostiosoite.",
+        "sendOn": "Valitse lähetyspäivä tästä päivästä eteenpäin."
+      }
+    },
+    "thanks": {
+      "title": "Kiitos! Lahjakortti on matkalla",
+      "bodyBuyer": "Lähetimme lahjakortin tulostettavana PDF:nä osoitteeseen {email}.",
+      "bodyRecipient": "Lähetämme lahjakortin osoitteeseen {recipientEmail} {date}. Kuitti on lähetetty sinulle osoitteeseen {email}.",
+      "pending": "Maksua vahvistetaan. Saat sähköpostin hetken kuluttua – voit sulkea tämän sivun.",
+      "notFound": "Emme löytäneet tätä lahjakorttia. Jos maksoit, saat vahvistuksen sähköpostilla.",
+      "back": "Takaisin etusivulle"
+    },
+    "pdf": {
+      "title": "Lahjakortti",
+      "eyebrow": "Lahja lemmikin ystävälle",
+      "festiveEyebrow": "Hyvää joulua",
+      "for": "Sinulle, {name}",
+      "covers": "Yksi {size}-taidevedos lemmikkisi muotokuvasta, toimitettuna kotiin.",
+      "from": "Terveisin {name}",
+      "codeLabel": "Lahjakorttikoodi",
+      "validUntil": "Voimassa {date} asti",
+      "howTitle": "Näin käytät sen",
+      "step1": "Avaa {url} ja lataa kuva lemmikistäsi.",
+      "step2": "Valitse tyyli ja katso muotokuva maksutta.",
+      "step3": "Kirjoita koodi tilauksen kohtaan Lahjakortti. Isommasta koosta maksat vain erotuksen.",
+      "delivery": "Vedokset toimitetaan käsin {city}n alueella."
+    },
+    "email": {
+      "eyebrow": "Lahjakortti",
+      "festiveEyebrow": "Joululahja",
+      "validUntil": "Voimassa {date} asti",
+      "cta": "Luo muotokuva",
+      "recipient": {
+        "subject": "{buyer} lähetti sinulle lahjakortin",
+        "title": "Sinulle on lahja, {recipient}!",
+        "intro": "{buyer} antoi sinulle lahjakortin: lemmikkisi muotokuva {size}-taidevedoksena. Lataa kuva, valitse tyyli ja tilaa vedos koodilla.",
+        "pdfNote": "Lahjakortti on liitteenä myös tulostettavana PDF-tiedostona."
+      },
+      "buyer": {
+        "subject": "Lahjakortti saajalle {recipient} on valmis",
+        "title": "Kiitos, {buyer}! Lahjakortti on valmis",
+        "intro": "Tässä on lahjakortti saajalle {recipient}. Tulosta liitteenä oleva PDF ja anna se käsin – tai välitä tämä viesti.",
+        "pdfNote": "Etkö näe liitettä? Lataa PDF täältä: {link}"
+      },
+      "receipt": {
+        "subject": "Kiitos! Lahjakortti saajalle {recipient} on ajastettu",
+        "eyebrow": "Tilausvahvistus",
+        "title": "Kiitos, {name}!",
+        "intro": "Lähetämme lahjakortin saajalle {recipient} osoitteeseen {email} {date}. Saaja saa koodin ja ohjeet sähköpostilla.",
+        "rows": {
+          "recipient": "Saaja",
+          "sendOn": "Lähetyspäivä",
+          "covers": "Kattaa",
+          "paid": "Maksettu",
+          "code": "Koodi"
+        },
+        "codeNote": "Koodi on tässä varmuuden vuoksi. Jos saaja ei saa viestiä, voit antaa koodin hänelle itse."
+      }
+    }
+  }
+}

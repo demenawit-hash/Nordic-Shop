@@ -1,0 +1,435 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+ * Colour tokens. Light ("blush paper") is the default; the dark ("gallery at
+ * night") palette applies when <html data-theme="dark"> is set by the theme
+ * toggle (see components/theme-toggle.tsx). Components only use the token
+ * utilities (bg-paper, text-ink, bg-surface...), so they follow the theme.
+ */
+@theme {
+  --color-paper: var(--t-paper);
+  --color-paper-deep: var(--t-paper-deep);
+  --color-surface: var(--t-surface);
+  --color-blush: var(--t-blush);
+  --color-ink: var(--t-ink);
+  --color-ink-soft: var(--t-ink-soft);
+  --color-muted: var(--t-muted);
+  --color-line: var(--t-line);
+  --color-accent: var(--t-accent);
+  --color-accent-deep: var(--t-accent-deep);
+  --color-on-accent: var(--t-on-accent);
+  --color-highlight: var(--t-highlight);
+  --color-band: var(--t-band);
+  --color-on-band: var(--t-on-band);
+  --color-gold: var(--t-gold);
+  --color-gold-ink: var(--t-gold-ink);
+  --color-brand-dog: var(--t-brand-dog);
+  --color-brand-cat: var(--t-brand-cat);
+  --color-info: var(--t-info);
+  --color-success: var(--t-success);
+  --color-danger: var(--t-danger);
+
+  /* next/font variables are set on <html> in app/layout.tsx */
+  --font-serif: var(--font-display), "Iowan Old Style", Palatino, Georgia, serif;
+  --font-sans: var(--font-body), ui-sans-serif, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --radius-card: 1.75rem;
+  --shadow-frame: var(--t-shadow-frame);
+  --shadow-card: var(--t-shadow-card);
+}
+
+:root {
+  color-scheme: light;
+  --t-paper: #fff8f6;
+  --t-paper-deep: #fdeef1;
+  --t-surface: #ffffff;
+  --t-blush: #ffe9ed;
+  --t-ink: #1c1417;
+  --t-ink-soft: #5e4e54;
+  --t-muted: #8a7279;
+  --t-line: #f0d9de;
+  --t-accent: #d6335a;
+  --t-accent-deep: #b8264a;
+  --t-on-accent: #ffffff;
+  --t-highlight: #ff5977;
+  --t-band: #1c1417;
+  --t-on-band: #fff8f6;
+  --t-gold: #e9a23b;
+  --t-gold-ink: #8a5a12;
+  --t-brand-dog: #b8264a;
+  --t-brand-cat: #ff5977;
+  --t-info: #2a3f6e;
+  --t-success: #1f7a5a;
+  --t-danger: #b3261e;
+  --t-shadow-frame: 0 1px 0 rgba(28, 20, 23, 0.06), 0 30px 60px -28px rgba(184, 38, 74, 0.42);
+  --t-shadow-card: 0 1px 2px rgba(28, 20, 23, 0.05), 0 14px 34px -18px rgba(184, 38, 74, 0.28);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --t-paper: #171013;
+  --t-paper-deep: #1f161a;
+  --t-surface: #271c21;
+  --t-blush: #3a2229;
+  --t-ink: #fbeef1;
+  --t-ink-soft: #dcc5cc;
+  --t-muted: #a88f97;
+  --t-line: #3d2c32;
+  --t-accent: #ff5977;
+  --t-accent-deep: #d6335a;
+  --t-on-accent: #1c0b10;
+  --t-highlight: #ff8aa1;
+  --t-band: #0f0a0c;
+  --t-on-band: #fbeef1;
+  --t-gold: #f0b45a;
+  --t-gold-ink: #f5c27a;
+  --t-brand-dog: #fbeef1;
+  --t-brand-cat: #ff5977;
+  --t-info: #8fb0e6;
+  --t-success: #6fcfa6;
+  --t-danger: #ef7d7d;
+  --t-shadow-frame: 0 1px 0 rgba(0, 0, 0, 0.3), 0 18px 40px -18px rgba(0, 0, 0, 0.8);
+  --t-shadow-card: 0 1px 0 rgba(0, 0, 0, 0.3), 0 20px 44px -24px rgba(0, 0, 0, 0.85);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-paper);
+    transition: background-color 0.2s ease, color 0.2s ease;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+  h3 {
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+/* Reference-style building blocks */
+@layer components {
+  /* The italic accent word in a serif headline ("…a work of <em>art</em>") */
+  .accent-word {
+    font-style: italic;
+    font-weight: 500;
+    color: var(--color-highlight);
+  }
+  /* Hand-drawn style underline under a heading word */
+  .underline-swash {
+    background: linear-gradient(transparent 82%, color-mix(in srgb, var(--color-accent) 30%, transparent) 82%, color-mix(in srgb, var(--color-accent) 30%, transparent) 94%, transparent 94%);
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    background: var(--color-surface);
+    padding: 0.4rem 0.9rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-ink);
+    box-shadow: 0 0 0 1px var(--color-line), 0 6px 16px -10px rgba(184, 38, 74, 0.28);
+  }
+  .float-card {
+    border-radius: 1rem;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    box-shadow: 0 0 0 1px var(--color-line), 0 18px 34px -16px rgba(184, 38, 74, 0.4);
+  }
+  /* Endless trust strip */
+  .marquee {
+    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  }
+  .marquee__track {
+    display: flex;
+    width: max-content;
+    animation: marquee 38s linear infinite;
+  }
+  .marquee:hover .marquee__track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@layer components {
+  /* A gilded frame around artwork */
+  .frame {
+    background: linear-gradient(145deg, #d9bf86, #9c7a37 45%, #e6cf98 70%, #8c6a2c);
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: var(--shadow-frame);
+  }
+  .frame > * {
+    border-radius: 2px;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Gilded museum frame (see components/ornate-frame.tsx) */
+  .ornate-frame {
+    padding: clamp(14px, 3.2vw, 26px);
+    background:
+      radial-gradient(ellipse at 30% 20%, rgba(255, 240, 200, 0.55), transparent 55%),
+      repeating-linear-gradient(90deg, rgba(90, 60, 20, 0.12) 0 2px, transparent 2px 7px),
+      linear-gradient(135deg, #f3dc9e 0%, #b88a3c 22%, #e9cd8a 40%, #8f6626 62%, #d9b66c 80%, #6f4b18 100%);
+    box-shadow:
+      0 30px 60px -20px rgba(40, 25, 10, 0.55),
+      0 10px 20px -8px rgba(40, 25, 10, 0.35),
+      inset 0 2px 1px rgba(255, 245, 210, 0.85),
+      inset 0 -3px 2px rgba(60, 38, 10, 0.55),
+      inset 2px 0 1px rgba(255, 240, 200, 0.5),
+      inset -2px 0 2px rgba(60, 38, 10, 0.45);
+  }
+  .ornate-frame__rope {
+    padding: clamp(5px, 1vw, 8px);
+    background:
+      repeating-linear-gradient(45deg, #f6e2a8 0 3px, #a77a30 3px 5px, #5e3f14 5px 6px, #d8b56a 6px 9px),
+      #c99a45;
+    box-shadow:
+      inset 0 0 0 1px rgba(60, 38, 10, 0.6),
+      0 0 0 1px rgba(255, 240, 200, 0.5);
+  }
+  .ornate-frame__lip {
+    padding: 3px;
+    background: linear-gradient(135deg, #fff1c4, #b8893a 50%, #6f4b18);
+  }
+  .ornate-frame__liner {
+    padding: clamp(10px, 2.4vw, 22px);
+    background:
+      repeating-linear-gradient(0deg, rgba(120, 100, 70, 0.05) 0 1px, transparent 1px 3px),
+      repeating-linear-gradient(90deg, rgba(120, 100, 70, 0.05) 0 1px, transparent 1px 3px),
+      #efe6d2;
+    box-shadow:
+      inset 0 4px 10px rgba(60, 40, 15, 0.35),
+      inset 0 0 0 1px rgba(60, 40, 15, 0.25);
+  }
+  .ornate-frame__fillet {
+    padding: 2px;
+    background: linear-gradient(135deg, #f6dfa0, #9c7a37 50%, #e6cf98);
+    box-shadow: 0 1px 3px rgba(40, 25, 10, 0.4);
+  }
+  .ornate-frame__fillet > * {
+    display: block;
+  }
+
+  /* Hero slideshow (see components/hero-slideshow.tsx) */
+  .hero-frame__slide {
+    opacity: 0;
+    transform: scale(1.08);
+    transition:
+      opacity 1.4s cubic-bezier(0.4, 0, 0.2, 1),
+      transform 6.5s cubic-bezier(0.25, 0.1, 0.25, 1);
+    will-change: opacity, transform;
+  }
+  .hero-frame__slide.is-active {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .hero-frame__dot {
+    width: 0.75rem;
+    transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease;
+  }
+  .hero-frame__dot[data-active="true"] {
+    width: 2.25rem;
+  }
+  .hero-frame__dot:not([data-active="true"]):hover {
+    background-color: var(--color-muted);
+  }
+  .hero-frame__progress {
+    animation-name: hero-progress;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+  }
+}
+
+/* "Painting in progress" stage (see components/artwork/painting-stage.tsx) */
+@layer components {
+  .painting-stage {
+    background:
+      radial-gradient(120% 80% at 50% 0%, #3a2817 0%, transparent 60%),
+      radial-gradient(100% 70% at 50% 100%, #2a1a10 0%, transparent 70%),
+      #120c08;
+    box-shadow:
+      0 0 0 1px rgba(217, 184, 106, 0.35),
+      0 0 0 6px rgba(217, 184, 106, 0.06),
+      0 40px 70px -30px rgba(0, 0, 0, 0.75),
+      inset 0 1px 0 rgba(255, 240, 200, 0.12);
+  }
+  .painting-stage__halo {
+    background: radial-gradient(55% 40% at 50% 46%, rgba(255, 196, 110, 0.28), transparent 70%);
+    animation: stage-breathe 4.8s ease-in-out infinite;
+  }
+  .painting-stage__wave {
+    opacity: 0.32;
+  }
+  .painting-stage__sheen {
+    background: linear-gradient(180deg, rgba(18, 12, 8, 0.55) 0%, transparent 22%, transparent 72%, rgba(18, 12, 8, 0.7) 100%);
+  }
+  .shuffle-card {
+    position: absolute;
+    left: 50%;
+    top: 47%;
+    width: 58%;
+    padding: 7px 7px 4px;
+    border-radius: 14px;
+    background: linear-gradient(160deg, #fbf6ec, #efe4cf);
+    box-shadow:
+      0 24px 40px -14px rgba(0, 0, 0, 0.7),
+      0 0 0 1px rgba(255, 255, 255, 0.5) inset;
+    transform: translate(-50%, -50%) rotate(-3deg);
+    will-change: transform;
+  }
+  .shuffle-card--a,
+  .shuffle-card--b {
+    animation: card-shuffle 6.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  }
+  .shuffle-card--b {
+    animation-delay: -3.2s;
+  }
+  .shuffle-card--solo {
+    animation: card-float 4.8s ease-in-out infinite;
+  }
+}
+
+/*
+ * Two cards, half a cycle apart: the front card holds, slides out to the side,
+ * tucks behind, and rises to the front again while the other card slides out.
+ */
+@keyframes card-shuffle {
+  0%,
+  30% {
+    transform: translate(-50%, -50%) rotate(-3deg) scale(1);
+    z-index: 3;
+  }
+  42% {
+    transform: translate(-118%, -48%) rotate(-16deg) scale(0.96);
+    z-index: 3;
+  }
+  45% {
+    z-index: 1;
+  }
+  58%,
+  80% {
+    transform: translate(-42%, -54%) rotate(7deg) scale(0.88);
+    z-index: 1;
+  }
+  95% {
+    z-index: 1;
+  }
+  97% {
+    z-index: 3;
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(-3deg) scale(1);
+    z-index: 3;
+  }
+}
+@keyframes card-float {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) rotate(-3deg);
+  }
+  50% {
+    transform: translate(-50%, -53%) rotate(2deg);
+  }
+}
+@keyframes stage-breathe {
+  0%,
+  100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shuffle-card--a,
+  .shuffle-card--b,
+  .shuffle-card--solo,
+  .painting-stage__halo {
+    animation: none !important;
+  }
+  .shuffle-card--b {
+    transform: translate(-42%, -54%) rotate(7deg) scale(0.88);
+    z-index: 1;
+  }
+  .shuffle-card--a {
+    z-index: 3;
+  }
+}
+
+@keyframes hero-progress {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+@keyframes scan {
+  0% {
+    top: -10%;
+  }
+  100% {
+    top: 105%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

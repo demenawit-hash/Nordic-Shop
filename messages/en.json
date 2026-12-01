@@ -1,0 +1,759 @@
+{
+  "meta": {
+    "tagline": "Turn your pet into a work of art.",
+    "description": "Turn a photo of your dog or cat into a historical portrait (a Medieval Lady, a Viking Warrior, a Royal King and more), printed on museum-quality A4 or A3 paper and delivered by hand in Jyväskylä.",
+    "create": "Create your portrait",
+    "artwork": "Your portrait",
+    "order": "Order your print",
+    "thankYou": "Thank you",
+    "terms": "Terms",
+    "privacy": "Privacy policy",
+    "giftCard": "Gift card",
+    "giftCardThanks": "Thank you for your gift card"
+  },
+  "nav": {
+    "create": "Create",
+    "createPortrait": "Create a portrait",
+    "myCreations": "My creations",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "businessId": "Business ID: {id}",
+    "madeIn": "Made in {city}",
+    "language": "Language",
+    "localeName": {
+      "en": "English",
+      "fi": "Suomi"
+    },
+    "themeLight": "Switch to light mode",
+    "themeDark": "Switch to dark mode",
+    "mainNav": "Main",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "sections": {
+      "styles": "Styles",
+      "how": "How it works",
+      "prints": "Prints",
+      "faq": "FAQ"
+    },
+    "announcement": "<b>Free preview</b> in about a minute · hand-delivered in {city}",
+    "explore": "Explore",
+    "help": "Help",
+    "footerBlurb": "Historical portraits of your dog or cat, printed on fine-art paper and delivered by hand in {city}. See it first, then decide.",
+    "securePayment": "Secure payment with Stripe",
+    "giftCard": "Gift card",
+    "christmas": {
+      "beforeDeadline": "<b>The perfect Christmas gift for pet lovers</b> 🎄 Order by {date} for delivery before Christmas Eve.",
+      "afterDeadline": "<b>Still time!</b> Buy a gift card, delivered instantly by email.",
+      "afterDeadlineLink": "Buy a gift card"
+    }
+  },
+  "home": {
+    "heroTitle": "Your pet,<br></br>as a <em>work of art</em>.",
+    "heroBody": "Upload a photo, choose a character, and see your dog or cat as a historical portrait in about a minute. Only pay if you love it.",
+    "cta": "Create my portrait",
+    "exampleAlt": "{pet} as {character}",
+    "howItWorks": "How it works",
+    "steps": {
+      "upload": {
+        "title": "Upload your pet's photo",
+        "body": "Any clear phone photo where you can see their face."
+      },
+      "character": {
+        "title": "Choose a character",
+        "body": "Thirteen portraits, from a Medieval Lady to The Diva."
+      },
+      "wall": {
+        "title": "See it framed",
+        "body": "Ready in about a minute. Your pet, unmistakably."
+      },
+      "order": {
+        "title": "Order your print",
+        "body": "Printed in A4 or A3 on fine-art paper and delivered by hand."
+      }
+    },
+    "printFeatures": {
+      "size": "A4 (21 × 29.7 cm) or A3 (29.7 × 42 cm), fits a standard frame",
+      "paper": "Heavyweight matte fine-art paper",
+      "checked": "Checked by a person before printing",
+      "delivery": "Hand-delivered to your door in {city}"
+    },
+    "faq": {
+      "likeness": {
+        "q": "Will it really look like my pet?",
+        "a": "That's the whole point. We keep your pet's face, markings and colours, and change only the costume and setting. Every portrait is checked before you see it, and again by a person before it's printed."
+      },
+      "photo": {
+        "q": "What kind of photo works best?",
+        "a": "A sharp photo in good light, with your pet's face clearly visible and looking roughly towards the camera. One pet per photo."
+      },
+      "pay": {
+        "q": "Do I have to pay to see the portrait?",
+        "a": "No. You see your finished portrait first, and only pay if you want the print."
+      },
+      "delivery": {
+        "q": "Where do you deliver?",
+        "a": "We hand-deliver in the {city} area. Printed and delivered within 7 business days."
+      },
+      "privacy": {
+        "q": "What happens to my photo?",
+        "a": "Your photo stays private. It's only used to create your portrait, and location data is removed as soon as you upload it."
+      },
+      "giftCards": {
+        "q": "How do gift cards work?",
+        "a": "Choose a gift card for an A4 or A3 print and pay securely. We email it to the recipient on the day you choose, or send it to you as a printable PDF to give in person. The recipient uploads a photo of their pet, picks a style, sees the preview for free and enters the code when ordering. If they choose A3 with an A4 card, they pay only the difference."
+      },
+      "giftCardValidity": {
+        "q": "How long are gift cards valid?",
+        "a": "{months} months from the day of purchase. The last day is printed on the card and in the email. Each code can be used once."
+      },
+      "christmasDelivery": {
+        "q": "Can I order for delivery before Christmas?",
+        "a": "Yes: order by {date}. We print and hand-deliver in the {city} area, and every order placed by {date} arrives before Christmas Eve."
+      },
+      "missedDeadline": {
+        "q": "What happens if I miss the deadline?",
+        "a": "You can still order, and we deliver within the usual 7 working days, but the print may not arrive by Christmas. A gift card is always on time: it's delivered instantly by email, and the recipient creates the portrait whenever they like."
+      }
+    },
+    "ctaTitle": "Ready to see them <em>on your wall</em>?",
+    "ctaBody": "It takes a minute, and the preview is free.",
+    "slideshowLabel": "Example portraits",
+    "showSlide": "Show {title}",
+    "heroChip": "Free preview · no credit card needed",
+    "seeAllStyles": "See all {count} styles",
+    "heroFacts": {
+      "noAccount": "No account needed"
+    },
+    "badges": {
+      "preview": "Ready in about a minute",
+      "seal": "SEE IT FIRST · THEN WE PRINT · "
+    },
+    "trustLabel": "Why Nordic Shop",
+    "trust": {
+      "freePreview": "Free preview, no account needed",
+      "minute": "Your portrait in about a minute",
+      "styles": "{count} portrait styles",
+      "paper": "Fine-art A4 and A3 prints",
+      "checked": "Checked by a person before printing",
+      "delivery": "Hand-delivered in {city}",
+      "payment": "Secure payment with Stripe"
+    },
+    "story": {
+      "caption": "In your living room",
+      "title": "They're part of the family. Now they're part of the <em>gallery</em>.",
+      "body": "Old masters painted kings, queens and generals. We paint the one who waits for you at the door: their face, their markings, their look, dressed for a portrait worthy of a museum wall.",
+      "chip": "Their face and markings stay theirs"
+    },
+    "styles": {
+      "title": "Choose the <u>character</u> that suits them.",
+      "body": "{count} portraits, from old-master oils to modern studio style.",
+      "filterLabel": "Filter styles",
+      "filters": {
+        "all": "All",
+        "feminine": "Ladies",
+        "masculine": "Gentlemen"
+      },
+      "choose": "Choose"
+    },
+    "promise": {
+      "big": "€0",
+      "title": "to see your portrait. <em>You only pay</em> if you want it on your wall.",
+      "points": {
+        "free": "Free preview",
+        "minute": "Ready in about a minute",
+        "pay": "Pay only for the print"
+      }
+    },
+    "how": {
+      "title": "From a photo on your phone to a portrait <em>on your wall</em>.",
+      "body": "No account, no waiting for an artist. You see the finished portrait before you decide anything.",
+      "photoTag": "Your photo",
+      "portraitTag": "The portrait"
+    },
+    "examples": {
+      "title": "The real pet, and <em>their portrait</em>.",
+      "body": "Real photos from our customers, next to the portrait we made."
+    },
+    "prints": {
+      "title": "Printed to <em>hang on your wall</em>.",
+      "sizes": {
+        "small": "Perfect for a shelf, desk or gallery wall.",
+        "large": "A statement piece above the sofa."
+      }
+    },
+    "faqTitle": "Questions, <em>answered</em>.",
+    "faqBody": "Anything else? Send us a message and we'll get back to you.",
+    "faqContact": "Email us",
+    "gift": {
+      "eyebrow": "Christmas gift",
+      "title": "A gift you won't find in <em>any store</em>",
+      "body": "Pets are family. A portrait of theirs as a king, a noble lady or a Viking warrior makes people laugh, tear up, and keep it on the wall for years.",
+      "noPhoto": "No photo of their pet? Give a gift card and they create the portrait themselves.",
+      "deadline": "Order by {date} and the print arrives before Christmas Eve.",
+      "ctaCreate": "Create a portrait",
+      "ctaGiftCard": "Buy a gift card"
+    }
+  },
+  "characters": {
+    "trendsetter": {
+      "name": "The Trendsetter",
+      "tagline": "Street style, turned all the way up",
+      "as": "the Trendsetter"
+    },
+    "ermine-king": {
+      "name": "The Ermine King",
+      "tagline": "Crowned in ermine and red velvet",
+      "as": "the Ermine King"
+    },
+    "lady-in-green": {
+      "name": "The Lady in Green",
+      "tagline": "Renaissance pearls and lace",
+      "as": "the Lady in Green"
+    },
+    "professor": {
+      "name": "The Professor",
+      "tagline": "Tweed, a scarf and reading glasses",
+      "as": "the Professor"
+    },
+    "diva": {
+      "name": "The Diva",
+      "tagline": "Pink leather and cat-eye shades",
+      "as": "the Diva"
+    },
+    "medieval-lady": {
+      "name": "Medieval Lady",
+      "tagline": "A graceful noblewoman of the castle",
+      "as": "a Medieval Lady"
+    },
+    "renaissance-lady": {
+      "name": "Renaissance Lady",
+      "tagline": "An aristocrat painted by the Italian masters",
+      "as": "a Renaissance Lady"
+    },
+    "royal-queen": {
+      "name": "Royal Queen",
+      "tagline": "A majestic queen in her palace",
+      "as": "a Royal Queen"
+    },
+    "medieval-lord": {
+      "name": "Medieval Lord",
+      "tagline": "A noble lord of the great hall",
+      "as": "a Medieval Lord"
+    },
+    "viking-warrior": {
+      "name": "Viking Warrior",
+      "tagline": "A fearless Norse warrior of the fjords",
+      "as": "a Viking Warrior"
+    },
+    "renaissance-nobleman": {
+      "name": "Renaissance Nobleman",
+      "tagline": "A wealthy aristocrat of the old masters",
+      "as": "a Renaissance Nobleman"
+    },
+    "royal-king": {
+      "name": "Royal King",
+      "tagline": "A crowned monarch in velvet and gold",
+      "as": "a Royal King"
+    },
+    "explorer": {
+      "name": "Noble Explorer",
+      "tagline": "A gentleman adventurer of a grand age",
+      "as": "a Noble Explorer"
+    },
+    "general": {
+      "name": "The General",
+      "tagline": "A decorated commander of the imperial army",
+      "as": "the General"
+    },
+    "exampleAlt": "{name} pet portrait example",
+    "petPhoto": "Pet photo"
+  },
+  "catalog": {
+    "products": {
+      "a3-premium-print": {
+        "name": "Premium Pet Portrait Print",
+        "description": "Museum-quality print on heavyweight matte fine-art paper with an elegant cream border, in A4 or A3. Ready for a standard frame."
+      }
+    },
+    "variants": {
+      "PRINT-A4": "A4 (21 × 29.7 cm)",
+      "PRINT-A3": "A3 (29.7 × 42 cm)"
+    },
+    "delivery": {
+      "local_delivery": {
+        "name": "Local delivery",
+        "description": "Hand-delivered to your door in the Jyväskylä area within 7 business days."
+      },
+      "pickup": {
+        "name": "Pickup",
+        "description": "Collect it from us in Jyväskylä. We'll message you when it's ready."
+      }
+    },
+    "lineItem": "{product} — {character}"
+  },
+  "create": {
+    "steps": {
+      "upload": "Upload photo",
+      "character": "Choose character",
+      "portrait": "Your portrait"
+    },
+    "progressLabel": "Progress",
+    "limitTitle": "You've created {limit} portraits.",
+    "limitBody": "Choose your favourite and turn it into wall art.",
+    "viewCreations": "View my creations",
+    "uploadTitle": "Upload a photo of your pet",
+    "uploadBody": "A clear, well-lit photo where you can see their face works best. One pet per photo.",
+    "petName": "Pet's name (optional)",
+    "petNamePlaceholder": "e.g. Max",
+    "yourPhoto": "Your photo",
+    "uploading": "Uploading your photo…",
+    "validating": "Checking your photo…",
+    "choosePhoto": "Choose a photo",
+    "busyHint": "This only takes a few seconds",
+    "formats": "From your camera roll · JPG, PNG, HEIC",
+    "tips": {
+      "face": "✓ Face visible",
+      "light": "✓ Good light",
+      "single": "✓ One pet"
+    },
+    "consent": "By uploading you agree to our <terms>terms</terms> and <privacy>privacy policy</privacy>. Your photo stays private.",
+    "chooseTitle": "Choose a character",
+    "chooseTitleFor": "Choose a character for {name}",
+    "differentPhoto": "Use a different photo",
+    "characterLegend": "Character",
+    "yourPet": "Your pet",
+    "createButton": "Create my {name} portrait",
+    "chooseFirst": "Choose a character",
+    "footnote": "Free preview · takes about a minute · {remaining} of {limit} free portraits left",
+    "charactersTeaser": "{count} characters are waiting for your pet",
+    "scan": {
+      "title": "Our studio is studying your photo",
+      "upload": "Uploading your photo",
+      "detect": "Finding your pet",
+      "face": "Looking for that face",
+      "sharp": "Checking sharpness",
+      "light": "Checking the light",
+      "ready": "Preparing the easel"
+    }
+  },
+  "photoRejection": {
+    "no_pet": "We couldn't find a pet in this photo. Please upload a photo where your pet is clearly visible.",
+    "multiple_pets": "We can see more than one animal. Please upload a photo with just one pet for now.",
+    "too_small": "Your pet looks a bit small in this photo. Try a closer photo where their face fills more of the picture.",
+    "blurry": "This photo looks a little blurry or dark. Please upload a sharper photo in good light.",
+    "face_not_visible": "We need to see your pet's face. Please upload a photo where they look towards the camera.",
+    "inappropriate": "We can't use this photo. Please upload a photo of your pet.",
+    "unreadable": "We couldn't read this photo. Please try a different one.",
+    "default": "Please upload a clearer photo where your pet is clearly visible.",
+    "TOO_SMALL": "This photo is too small ({width} × {height} pixels). Please upload a photo at least {minPx} pixels on its shortest side — an original from your camera roll works best, not one saved from a chat app."
+  },
+  "errors": {
+    "GENERIC": "Something went wrong. Please try again.",
+    "NETWORK": "Something went wrong. Please check your connection and try again.",
+    "UPLOAD_FAILED": "Your photo didn't upload. Please check your connection and try again.",
+    "VALIDATION": "Please check the form and try again.",
+    "INTERNAL": "Something went wrong. Please try again.",
+    "BAD_JSON": "Something went wrong. Please try again.",
+    "BAD_ORIGIN": "Something went wrong. Please reload the page and try again.",
+    "CAPTCHA": "Please confirm you're human and try again.",
+    "RATE_LIMITED": "You're going a little fast. Please wait a while and try again.",
+    "PAYLOAD_TOO_LARGE": "Please upload a smaller photo.",
+    "FILE_TOO_LARGE": "Please upload a smaller photo.",
+    "UNSUPPORTED_FORMAT": "Please upload a JPG, PNG, WebP or HEIC photo.",
+    "UNREADABLE_IMAGE": "We couldn't read this photo. Please try a different one.",
+    "UPLOAD_MISSING": "Your photo didn't finish uploading. Please try again.",
+    "PHOTO_NOT_VALID": "Please upload a clearer photo where your pet is clearly visible.",
+    "NO_SESSION": "Your session expired. Please upload your photo again.",
+    "FORBIDDEN": "This link has expired. Please try again.",
+    "NOT_FOUND": "We couldn't find that. Please start again.",
+    "NOT_AVAILABLE": "That isn't available right now. Please try again later.",
+    "NOT_READY": "Your portrait isn't ready yet. Please try again in a moment.",
+    "GENERATION_LIMIT": "You've used all your free portraits. Choose your favourite and order it.",
+    "BAD_DELIVERY": "Please choose a delivery option.",
+    "ADDRESS_REQUIRED": "Please enter your delivery address.",
+    "OUT_OF_AREA": "Sorry, we currently only deliver in the Jyväskylä area. Please check your postal code.",
+    "PROMO_INVALID": "This promo code isn't valid.",
+    "BAD_VARIANT": "Please choose a print size.",
+    "GIFT_CARD_INVALID": "This gift card code isn't valid.",
+    "GIFT_CARD_USED": "This gift card has already been used.",
+    "GIFT_CARD_EXPIRED": "This gift card has expired.",
+    "GIFT_CARD_IN_USE": "This gift card is being used in another order right now. Please try again in a moment.",
+    "GIFT_CARD_BAD_DATE": "Please choose a delivery date from today onwards.",
+    "PROMO_WITH_GIFT_CARD": "You can use either a promo code or a gift card on one order."
+  },
+  "artwork": {
+    "stages": {
+      "queued": "Photo received",
+      "generating": "Painting your portrait",
+      "evaluating": "Checking every detail",
+      "finalizing": "Preparing your print"
+    },
+    "creatingTitle": "Creating your pet portrait…",
+    "reassureShort": "This usually takes about a minute.",
+    "reassureMedium": "Almost there — we're taking extra care with the details.",
+    "reassureLong": "Still working on it. We double-check every portrait, so this one is taking a little longer.",
+    "keepOpen": "You can keep this page open.",
+    "pollError": "Having trouble connecting — we'll keep trying.",
+    "emailSaved": "We'll email you a link to your portrait.",
+    "emailSend": "Send",
+    "emailPlaceholder": "you@example.com",
+    "emailInvalid": "Please enter a valid email",
+    "emailWhileWaiting": "Prefer not to wait? Get a link by email (optional)",
+    "emailWhereToSend": "Where should we send it?",
+    "emailSendThis": "Send this portrait to my email",
+    "reviewTitle": "Your portrait is getting a final touch",
+    "reviewBody": "Our automatic check wasn't completely happy with this one, so a person is reviewing it before you see it. This usually takes a few hours.",
+    "failedTitle": "We couldn't create this portrait",
+    "failedBody": "Something went wrong on our side. It often helps to try again, or to use a different photo. This one didn't use up a free portrait.",
+    "tryAgain": "Try again",
+    "differentPhoto": "Use a different photo",
+    "eyebrow": "Your portrait",
+    "yourPet": "Your pet",
+    "title": "{pet} as {characterAs}",
+    "alt": "{pet} as {character}",
+    "motto": "Your pet. Your story. Your artwork.",
+    "limitTitle": "You've created {limit} portraits. Which one belongs on your wall?",
+    "limitBody": "Tap any of your creations below to see it framed, then order your favourite.",
+    "orderArtwork": "Order this artwork · from {price}",
+    "orderPrint": "Order this print · from {price}",
+    "tryAnother": "Try another character",
+    "viewCreations": "View my creations",
+    "checkedByPerson": "✓ Checked by a person before printing",
+    "localDelivery": "✓ Home delivery in {city}",
+    "paintingTips": {
+      "sketch": "Sketching the pose…",
+      "palette": "Mixing the oil paints…",
+      "fur": "Painting every whisker…",
+      "costume": "Tailoring the costume…",
+      "gold": "Adding the gold embroidery…",
+      "light": "Setting the candlelight…",
+      "varnish": "Varnishing the canvas…"
+    }
+  },
+  "gallery": {
+    "title": "My creations",
+    "usage": "{used} / {limit} free portraits used",
+    "item": "{name} portrait",
+    "itemActive": "{name} portrait (showing)",
+    "painting": "Painting…",
+    "finalTouches": "Final touches"
+  },
+  "frame": {
+    "caption": "Preview · frame not included",
+    "colourLabel": "Frame colour",
+    "colourOption": "{colour} frame",
+    "colours": {
+      "oak": "Oak",
+      "black": "Black",
+      "white": "White"
+    },
+    "viewLabel": "View",
+    "viewRoom": "In your home",
+    "viewClose": "Close-up",
+    "roomAlt": "A cosy living room with a sofa by the window",
+    "enlarge": "View larger",
+    "close": "Close"
+  },
+  "order": {
+    "unavailableTitle": "This portrait isn't available to order",
+    "unavailableBody": "It may still be in progress, or the link is incomplete.",
+    "createPortrait": "Create a portrait",
+    "title": "Order your print",
+    "cancelled": "Payment was cancelled. You can try again whenever you're ready.",
+    "yourPortrait": "Your portrait",
+    "petAs": "{pet}, the {character}",
+    "print": "Print",
+    "delivery": "Delivery",
+    "free": "Free",
+    "total": "Total",
+    "vatNote": "VAT included. Secure payment by Stripe.",
+    "yourDetails": "Your details",
+    "fullName": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "phonePlaceholder": "+358 40 123 4567",
+    "phoneHint": "Only used to arrange delivery.",
+    "deliveryAddress": "Delivery address",
+    "street": "Street address",
+    "line2": "Apartment, staircase (optional)",
+    "postalCode": "Postal code",
+    "city": "City",
+    "notes": "Delivery notes (optional)",
+    "notesPlaceholder": "Door code, name on the door, best time to deliver…",
+    "country": "Country",
+    "countryFinland": "Finland",
+    "deliveryAreaNote": "We deliver to addresses in the Jyväskylä area (postal codes starting with 40).",
+    "promoLabel": "Promo code",
+    "promoApply": "Apply",
+    "promoApplied": "Promo code {code} applied",
+    "promoRemove": "Remove",
+    "promoDiscount": "{code} (−{percent}%)",
+    "promoLine": "promo {code} −{percent}%",
+    "submit": "Continue to payment · {total}",
+    "submitFree": "Place free order",
+    "returnsNote": "Because each portrait is personalised, it can't be returned — but if there's a problem with your print, we'll make it right.",
+    "fieldErrors": {
+      "name": "Please enter your name",
+      "email": "Please enter a valid email",
+      "phone": "Please enter a valid phone number",
+      "address": "Please enter your street address and city"
+    },
+    "size": "Print size",
+    "giftCardLabel": "Gift card",
+    "giftCardApply": "Redeem",
+    "giftCardApplied": "Gift card {code} applied",
+    "giftCardRemove": "Remove",
+    "giftCardCredit": "Gift card ({size})",
+    "giftCardLine": "gift card −{amount}",
+    "giftCardHint": "Your gift card covers an {size} print. For a larger size you pay only the difference.",
+    "giftCardOrPromo": "You can use either a promo code or a gift card.",
+    "isGift": "Is this a gift?",
+    "isGiftHint": "Add gift wrapping and a message.",
+    "giftWrap": "Gift wrapping",
+    "giftWrapPrice": "+{price}",
+    "giftMessage": "Message for the gift card (optional)",
+    "giftMessagePlaceholder": "Merry Christmas! Now Biscuit gets a spot on the wall too.",
+    "giftMessageHint": "We write it on a card in the package.",
+    "hidePrices": "Hide prices on the delivery note"
+  },
+  "orderStatus": {
+    "missingRef": "Missing order reference.",
+    "missing": "We couldn't find this order in your current session. Your confirmation email has the details.",
+    "failedTitle": "Payment didn't go through",
+    "failedBody": "No money was taken. You can try again from your portrait page.",
+    "processing": "Payment processing…",
+    "slow": "This is taking longer than usual. You'll receive an email as soon as your payment is confirmed.",
+    "moment": "This only takes a moment.",
+    "thanks": "Thank you!",
+    "orderNumber": "Order #{number}",
+    "confirmation": "Your personalized pet art is now being prepared. We've sent a confirmation to <strong>{email}</strong>.",
+    "status": "Status",
+    "totalPaid": "Total paid",
+    "delivery": "Delivery",
+    "pickup": "Pickup",
+    "localDelivery": "Local delivery",
+    "createAnother": "Create another portrait",
+    "yourPortrait": "Your portrait",
+    "redirecting": "Taking you back to the home page…",
+    "statuses": {
+      "paid": "Payment received",
+      "approved": "Approved for printing",
+      "printing": "Being printed",
+      "ready": "Ready",
+      "delivered": "Delivered",
+      "on_hold": "We're checking a detail and will contact you"
+    }
+  },
+  "notFound": {
+    "title": "We couldn't find that page",
+    "body": "The link may be incomplete or expired.",
+    "home": "Go to the homepage"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "body": "Please try again. If it keeps happening, contact us and we'll help.",
+    "retry": "Try again"
+  },
+  "legal": {
+    "draft": "Draft — placeholder text that must be reviewed and completed (processors) before launch.",
+    "terms": {
+      "title": "Terms of sale",
+      "intro": "These terms apply to orders from {name}, a service of {legalName} (Business ID {businessId}).",
+      "sections": {
+        "portrait": {
+          "title": "Your portrait",
+          "body": "You see a preview of your portrait before buying. The printed artwork is produced from that preview. Small differences in colour between screens and paper are normal."
+        },
+        "prices": {
+          "title": "Prices and payment",
+          "body": "Prices are shown in euros and include VAT. Payment is taken at checkout through Stripe."
+        },
+        "delivery": {
+          "title": "Delivery",
+          "body": "We deliver by hand in the {city} area. We deliver within 7 business days of payment."
+        },
+        "returns": {
+          "title": "Personalised products and returns",
+          "body": "Because each portrait is made to order from your own photo, the 14-day right of withdrawal does not apply to personalised goods (Consumer Protection Act, ch. 6 §16). If your print arrives damaged or has a printing defect, contact us within 14 days and we'll reprint it or refund you."
+        },
+        "photo": {
+          "title": "Your photo",
+          "body": "You confirm you have the right to use the photo you upload. You keep ownership of your photo; you may use your portrait for personal purposes."
+        }
+      }
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "This policy explains how {name}, a service of {legalName} (\"we\", Business ID {businessId}), handles personal data.",
+      "sections": {
+        "collect": {
+          "title": "What we collect",
+          "body": "The photo you upload, your pet's name if you give it, and — when you order — your name, email, phone number and delivery address. Payment is handled by Stripe; we never see your card details."
+        },
+        "photos": {
+          "title": "How photos are processed",
+          "body": "When you upload a photo we remove its metadata (including any location data) and store a private copy. To create your portrait, the photo is sent to our image-generation provider [name, e.g. fal.ai] and our quality-check provider [name, e.g. Anthropic]. These providers process the image on our behalf and may be located outside the EU; we rely on [Standard Contractual Clauses / provider DPA]. Photos are not used to train models by us."
+        },
+        "why": {
+          "title": "Why we use your data",
+          "body": "To create your portrait and fulfil your order (contract), to keep records required by accounting law (legal obligation), and to understand how our service is used in aggregate (legitimate interest)."
+        },
+        "retention": {
+          "title": "How long we keep it",
+          "body": "Order records are kept as long as accounting law requires."
+        },
+        "rights": {
+          "title": "Your rights",
+          "body": "You can ask to see, correct or delete your data at any time by writing to {email}. You can also complain to the Finnish Data Protection Ombudsman."
+        }
+      }
+    }
+  },
+  "email": {
+    "footer": {
+      "questions": "Questions? Just reply to this email or write to {email}.",
+      "signoff": "{name} · Printed by hand in {city}"
+    },
+    "confirmation": {
+      "subject": "Payment received — order #{number}",
+      "preheader": "Thank you, {name}! Your portrait is now in our studio.",
+      "eyebrow": "Payment confirmed",
+      "title": "Thank you, {name}!",
+      "intro": "Your payment went through and your portrait is now in our studio, ready to be printed on museum-quality paper. Here's your receipt.",
+      "heroAlt": "Photo of {pet}",
+      "details": {
+        "order": "Order number",
+        "pet": "Pet",
+        "portrait": "Portrait",
+        "delivery": "Delivery",
+        "paid": "Amount paid",
+        "date": "Payment date",
+        "size": "Size",
+        "giftCard": "Gift card",
+        "gift": "Gift",
+        "giftWrapped": "Gift wrapped",
+        "giftNotWrapped": "No wrapping"
+      },
+      "portrait": "{pet} as {characterAs}",
+      "nextTitle": "What happens next",
+      "next": {
+        "check": "Someone from our studio checks your portrait by eye before it's printed.",
+        "print": "We print it on thick matte fine-art paper with a cream border.",
+        "delivery": "We'll email you when it's on its way to you.",
+        "pickup": "We'll email you as soon as it's ready to collect."
+      },
+      "journey": "Your portrait will soon be on its way",
+      "journeyFrom": "Studio",
+      "journeyTo": "Your home"
+    },
+    "ready": {
+      "subject": "Your pet portrait is ready (order #{number})",
+      "eyebrow": "Order #{number}",
+      "title": "Your pet portrait is ready",
+      "greeting": "Hi {name}, good news!",
+      "pickup": "It's ready for pickup. We'll message you with the details.",
+      "delivery": "It's printed, packed and will be delivered to you shortly.",
+      "order": "Order",
+      "status": "Status",
+      "statusPickup": "Ready for pickup",
+      "statusDelivery": "Out for delivery soon"
+    }
+  },
+  "giftCard": {
+    "lineItem": "Gift card – {size} fine-art print",
+    "lineItemDescription": "For {recipient} · {product}",
+    "page": {
+      "eyebrow": "Gift card",
+      "title": "Give the gift of a <em>portrait</em>",
+      "body": "They upload a photo of their pet, choose one of {count} styles and get a fine-art print delivered. You don't need a photo.",
+      "points": {
+        "photo": "No photo of their pet needed",
+        "preview": "They see the portrait for free before ordering",
+        "valid": "Valid for {months} months"
+      },
+      "sizeLegend": "What should the gift card cover?",
+      "sizeOption": "{size} print",
+      "buyerLegend": "Your details",
+      "buyerName": "Your name",
+      "buyerEmail": "Your email",
+      "buyerEmailHint": "We send the receipt and the printable card here.",
+      "recipientLegend": "Recipient",
+      "recipientName": "Recipient's name",
+      "message": "Personal message (optional)",
+      "messagePlaceholder": "Merry Christmas! Now Biscuit gets a spot on the wall too.",
+      "messageHint": "Up to {max} characters. It's shown on the card.",
+      "deliveryLegend": "How should we deliver the gift card?",
+      "deliveryRecipient": "By email, straight to the recipient",
+      "deliveryRecipientHint": "Choose the day we send it.",
+      "deliveryBuyer": "To me as a printable PDF",
+      "deliveryBuyerHint": "Give it in person. We email it to you right away.",
+      "recipientEmail": "Recipient's email",
+      "sendOn": "Send on",
+      "submit": "Continue to payment · {price}",
+      "secure": "Secure payment by Stripe. The card is valid for {months} months.",
+      "cancelled": "The payment was cancelled and you weren't charged. You can try again.",
+      "fieldErrors": {
+        "buyerName": "Please enter your name.",
+        "buyerEmail": "Please enter a valid email address.",
+        "recipientName": "Please enter the recipient's name.",
+        "recipientEmail": "Please enter the recipient's email address.",
+        "sendOn": "Please choose a date from today onwards."
+      }
+    },
+    "thanks": {
+      "title": "Thank you! Your gift card is on its way",
+      "bodyBuyer": "We've emailed the gift card to {email} as a printable PDF.",
+      "bodyRecipient": "We'll email the gift card to {recipientEmail} on {date}. Your receipt has been sent to {email}.",
+      "pending": "We're confirming the payment. You'll get an email in a moment; you can close this page.",
+      "notFound": "We couldn't find this gift card. If you paid, you'll get a confirmation by email.",
+      "back": "Back to the home page"
+    },
+    "pdf": {
+      "title": "Gift card",
+      "eyebrow": "A gift for a pet lover",
+      "festiveEyebrow": "Merry Christmas",
+      "for": "For {name}",
+      "covers": "One {size} fine-art print of your pet's portrait, delivered to your door.",
+      "from": "With love, {name}",
+      "codeLabel": "Gift card code",
+      "validUntil": "Valid until {date}",
+      "howTitle": "How to use it",
+      "step1": "Go to {url} and upload a photo of your pet.",
+      "step2": "Choose a style and see the portrait for free.",
+      "step3": "Enter the code under Gift card when you order. For a larger size you pay only the difference.",
+      "delivery": "Prints are hand-delivered in the {city} area."
+    },
+    "email": {
+      "eyebrow": "Gift card",
+      "festiveEyebrow": "A Christmas gift",
+      "validUntil": "Valid until {date}",
+      "cta": "Create the portrait",
+      "recipient": {
+        "subject": "{buyer} sent you a gift card",
+        "title": "A gift for you, {recipient}!",
+        "intro": "{buyer} has given you a gift card: a portrait of your pet as an {size} fine-art print. Upload a photo, choose a style and order the print with your code.",
+        "pdfNote": "The gift card is also attached as a printable PDF."
+      },
+      "buyer": {
+        "subject": "Your gift card for {recipient} is ready",
+        "title": "Thank you, {buyer}! Your gift card is ready",
+        "intro": "Here is the gift card for {recipient}. Print the attached PDF and give it in person, or forward this email.",
+        "pdfNote": "Can't see the attachment? Download the PDF here: {link}"
+      },
+      "receipt": {
+        "subject": "Thank you! Your gift card for {recipient} is scheduled",
+        "eyebrow": "Order confirmation",
+        "title": "Thank you, {name}!",
+        "intro": "We'll email the gift card to {recipient} at {email} on {date}. They'll get the code and how to use it.",
+        "rows": {
+          "recipient": "Recipient",
+          "sendOn": "Sending on",
+          "covers": "Covers",
+          "paid": "Paid",
+          "code": "Code"
+        },
+        "codeNote": "The code is here just in case. If the recipient doesn't get the email, you can give it to them yourself."
+      }
+    }
+  }
+}
