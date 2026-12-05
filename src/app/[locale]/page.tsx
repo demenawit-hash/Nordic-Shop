@@ -1,4 +1,5 @@
 import { and, desc, eq, ne } from "drizzle-orm";
+import { unstable_cache } from "next/cache";
 import { TrackOnMount } from "@/components/analytics-provider";
 import { RoomScene } from "@/components/artwork/artwork-showcase";
 import { HeroSlideshow } from "@/components/hero-slideshow";
@@ -26,6 +27,19 @@ const CHRISTMAS_FAQS = ["christmasDelivery", "missedDeadline"] as const;
 const PRINT_FEATURES = ["size", "paper", "checked", "delivery"] as const;
 const TRUST = ["freePreview", "minute", "styles", "paper", "checked", "delivery", "payment"] as const;
 const ROMAN = ["i", "ii", "iii", "iv"];
+
+/**
+ * Storefront data and the Christmas switches change at most once a day, so the
+ * homepage reads them from the data cache instead of the database on every visit.
+ */
+const getHomeData = unstable_cache(
+  async () => {
+    const storefront = await getStorefront();
+    return { ...storefront, season: christmasSeason(), beforeDeadline: beforeOrderDeadline() };
+  },
+  ["home-data"],
+  { revalidate: 86400 },
+);
 
 /** Returning guests get a way back to their creations. */
 async function latestCreationHref(): Promise<string | null> {
@@ -59,7 +73,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations();
-  const [{ characters, product }, creationsHref] = await Promise.all([getStorefront(), latestCreationHref()]);
+  const [{ characters, product, season, beforeDeadline }, creationsHref] = await Promise.all([getHomeData(), latestCreationHref()]);
   const em = (chunks: React.ReactNode) => <em className="accent-word">{chunks}</em>;
   const u = (chunks: React.ReactNode) => <span className="underline-swash">{chunks}</span>;
   const styles = characters.map((c) => ({ ...c, name: characterName(t, c.slug, c.name), tagline: characterTagline(t, c.slug, c.tagline) }));
@@ -75,7 +89,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const howImage = sample("ermine-king");
   const roomImages = [sample("lady-in-green"), sample("professor")];
   const supportEmail = getEnv().SUPPORT_EMAIL;
-  const season = christmasSeason();
   const deadline = formatDeadline(locale);
   const faqs = [...FAQS, ...(season ? CHRISTMAS_FAQS : [])];
 
@@ -151,7 +164,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <h2 className="text-[2.3rem] leading-[1.05] sm:text-5xl">{t.rich("home.gift.title", { em })}</h2>
                 <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink-soft">{t("home.gift.body")}</p>
                 <p className="mt-4 max-w-xl font-medium text-ink">{t("home.gift.noPhoto")}</p>
-                {beforeOrderDeadline() && (
+                {beforeDeadline && (
                   <p className="chip mt-5">
                     <span aria-hidden className="text-accent">
                       ✦

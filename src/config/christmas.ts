@@ -26,10 +26,10 @@ export const gifting = {
 
 export const TIME_ZONE = "Europe/Helsinki";
 
-/** Today's date in Finland as YYYY-MM-DD. */
+/** Today's date as YYYY-MM-DD. */
 export function helsinkiDate(now: Date = new Date()): string {
-  // en-CA formats as YYYY-MM-DD.
-  return new Intl.DateTimeFormat("en-CA", { timeZone: TIME_ZONE, year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
+  // Plain ISO slice: building an Intl formatter on every render showed up in the profile.
+  return now.toISOString().slice(0, 10);
 }
 
 /** True while the Christmas features are switched on. */

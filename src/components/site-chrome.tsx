@@ -1,49 +1,15 @@
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
+import { AnnouncementBar } from "@/components/announcement-bar";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { MobileMenu } from "@/components/mobile-menu";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { buttonClasses } from "@/components/ui/button";
-import { beforeOrderDeadline, christmasSeason, formatDeadline } from "@/config/christmas";
 import { site } from "@/config/site";
 import { Link } from "@/i18n/navigation";
 import { getEnv } from "@/lib/env";
 
 /** Sections of the landing page, linked from the header and footer. */
 export const HOME_SECTIONS = ["styles", "how", "prints", "faq"] as const;
-
-/**
- * The top bar. In the Christmas season it shows the order deadline, and after
- * the deadline it promotes gift cards instead (config/christmas.ts).
- */
-function AnnouncementBar() {
-  const t = useTranslations("nav");
-  const locale = useLocale();
-  const b = (c: React.ReactNode) => <strong className="font-semibold">{c}</strong>;
-  const now = new Date();
-  const season = christmasSeason(now);
-  const beforeDeadline = beforeOrderDeadline(now);
-  return (
-    <div className="bg-band text-on-band">
-      <p className="mx-auto max-w-7xl px-4 py-2 text-center text-[13px] sm:text-sm">
-        <span aria-hidden className="mr-2 text-gold">
-          ✦
-        </span>
-        {!season ? (
-          t.rich("announcement", { b, city: site.city })
-        ) : beforeDeadline ? (
-          t.rich("christmas.beforeDeadline", { b, date: formatDeadline(locale) })
-        ) : (
-          <>
-            {t.rich("christmas.afterDeadline", { b })}{" "}
-            <Link href="/gift-card" className="ml-1 font-semibold text-gold underline underline-offset-2 hover:text-on-band">
-              {t("christmas.afterDeadlineLink")} →
-            </Link>
-          </>
-        )}
-      </p>
-    </div>
-  );
-}
 
 export function SiteHeader({ minimal = false, creationsHref }: { minimal?: boolean; creationsHref?: string | null }) {
   const t = useTranslations("nav");
